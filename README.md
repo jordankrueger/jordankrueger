@@ -29,7 +29,9 @@ I'm an optimist with a plan: America just turned 250, and I've [sketched out wha
 ## Latest from the blog
 
 <!-- BLOG-POST-LIST:START -->
-- [Run an accessibility check on your own site before someone else does](https://jordankrueger.com/blog/)
+- [Run an accessibility check on your own site before someone else does](https://jordankrueger.com/blog/accessibility-check-your-own-site/)
+- [The open internet is just getting started](https://jordankrueger.com/blog/open-internet-just-getting-started/)
+- [How to check your own writing over time](https://jordankrueger.com/blog/check-your-own-writing-over-time/)
 <!-- BLOG-POST-LIST:END -->
 
 [All posts](https://jordankrueger.com/blog) · [Get them by email in Mission Control](https://jordankrueger.com/#subscribe)
