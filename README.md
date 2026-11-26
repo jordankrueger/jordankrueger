@@ -2,11 +2,13 @@
 <tr>
 <td valign="top">
 
-# Hi, I'm Jordan 👋
+# Hiya, I'm Jordan 👋
 
-I build tools and run systems that help progressive advocacy organizations work better — from Directors of Operations who need their tech stack to stop fighting them, to campaigners who need AI-assisted research without losing the plot.
+**Hopeful about AI. Serious about a brighter future.**
 
-Founder of **[CampaignHelp](https://campaign.help)**, former Director of Operations at **CREDO Action**. Based in Pittsburgh.
+By day I run **[CampaignHelp](https://campaign.help)** and **[Grounded AI](https://groundedai.help)**, helping progressive nonprofits with their tech and with using AI well. Before that I was Director of Operations at **CREDO Action**.
+
+I'm an optimist with a plan: America just turned 250, and I've [sketched out what I want it to look like at 300](https://jordankrueger.com/2076). I live in Pittsburgh, and I still run [StarBase 118](https://www.starbase118.net), the Star Trek roleplaying community I founded in 1994.
 
 > Progressive movements can't afford crappy tools or vendor lock-in.
 > I build, fix, and occasionally rip things out.
@@ -20,7 +22,17 @@ Founder of **[CampaignHelp](https://campaign.help)**, former Director of Operati
 
 ## Toolbelt
 
-![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white) ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white) ![Codex](https://img.shields.io/badge/Codex-000000?style=flat-square) ![ChatGPT](https://img.shields.io/badge/ChatGPT-10A37F?style=flat-square) ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+
+---
+
+## Latest from the blog
+
+<!-- BLOG-POST-LIST:START -->
+- [Run an accessibility check on your own site before someone else does](https://jordankrueger.com/blog/)
+<!-- BLOG-POST-LIST:END -->
+
+[All posts](https://jordankrueger.com/blog) · [Get them by email in Mission Control](https://jordankrueger.com/#subscribe)
 
 ---
 
@@ -56,6 +68,9 @@ Founder of **[CampaignHelp](https://campaign.help)**, former Director of Operati
 
 - 🌐 **[CampaignHelp](https://campaign.help)** — my consulting firm
 - 📝 **[jordankrueger.com](https://jordankrueger.com)** — personal site and writing
+- 🌱 **[Grounded AI](https://groundedai.help)** — AI talks, workshops, and advisory for nonprofit operations leaders
+- 🗺️ **[2076](https://jordankrueger.com/2076)** — what I want America to look like at 300
+- 📚 **[Where the Roads Used to Be](https://wheretheroadsusedtobe.com)** — my picture book about a hopeful future, for ages 4 to 8
 - 🗂️ **[Projects](https://jordankrueger.com/projects)** — the longer story behind each of these
 - 🧰 **[Free tools for advocacy orgs](https://jordankrueger.com/tools)** — the catalog I keep up to date
 - 🤖 **[AI showcase](https://jordankrueger.com/ai)** — 40+ things I've built with Claude Code
